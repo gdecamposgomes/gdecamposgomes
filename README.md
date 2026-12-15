@@ -86,7 +86,7 @@
 ---
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=gdecamposgomes&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://komarev.com/ghpvc/?username=gdecamposgomes&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=0e75b6&style=flat" alt="Profile views"/>
 </p>
 
 ---
