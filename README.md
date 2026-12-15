@@ -17,9 +17,13 @@
 
 ## 👋 Sobre mim | About me
 
-**🇧🇷** Olá! Sou o Guilherme de Campos Gomes, recém-formado como **Técnico em Desenvolvimento de Sistemas** pelo SESI SENAI. Sou apaixonado por programação, gosto muito de desenvolvimento web com Flask e atuo como full stack. Também tenho vontade de voltar a trabalhar com **desenvolvimento de jogos**. Estou em busca de oportunidades para crescer e contribuir com bons projetos.
+**🇧🇷** Olá! Sou o Guilherme de Campos Gomes, recém-formado como **Técnico em Desenvolvimento de Sistemas** pelo SENAI, em modalidade integrada ao Ensino Médio pelo SESI.
+Foi estudando lógica de programação que encontrei o que realmente gosto de fazer. Hoje, meu foco principal está em **Python** e **Flask** — ferramenta com a qual já tive a experiência de desenvolver um projeto real, aplicado em produção. Tenho um leve interesse em **gamedev**, área que já me aventurei um pouco no passado e pretendo retomar um dia.
+Uso este espaço para registrar minha evolução, compartilhar código e construir soluções reais.
 
-**🇺🇸** Hi! I'm Guilherme de Campos Gomes, a recent graduate with a **Systems Development Technician** degree from SESI SENAI. I love programming, I'm especially fond of web development with Flask, and I work as a full stack developer. I'm also eager to get back into **game development**. I'm looking for opportunities to grow and contribute to great projects.
+**🇺🇸** Hello! I’m Guilherme de Campos Gomes, a recent graduate of the **Systems Development Technician** program at SENAI, completed as part of an integrated curriculum with my high school education at SESI.
+It was while studying programming logic that I discovered what I truly enjoy doing. Currently, my primary focus is on **Python** and **Flask**, a framework I’ve already used to develop a real-world project that was deployed to production. I also have a keen interest in **gamedev**, a field I’ve explored a bit in the past and plan to return to someday.
+I’ll be using this space to document my professional growth, share code, and build real-world solutions.
 
 ---
 
@@ -79,22 +83,15 @@
 
 | Projeto | Descrição | Tecnologias |
 |---------|-----------|-------------|
-| [**Nome do Projeto 1**](https://github.com/gdecamposgomes/sonic-battle) | Descrição curta do que o projeto faz. | `Python` |
-| [**Nome do Projeto 2**](https://github.com/gdecamposgomes/candidatura-senai) | Descrição curta do que o projeto faz. | `C#` `.NET MAUI` `SQLite` |
-| [**Nome do Projeto 3**](https://github.com/gdecamposgomes/ciesp-conecta) | Descrição curta do que o projeto faz. | `HTML` `CSS` `JavaScript` |
+| [**Sonic Battle**](https://github.com/gdecamposgomes/sonic-battle) | Meu primeiro projeto, desenvolvido de forma autônoma no 1º semestre do SENAI. É um jogo de luta em turnos para terminal com suporte a áudio e gráficos ASCII, selecionado para exposição no Mundo SENAI 2025. | `Python` |
+| [**Candidatura SENAI**](https://github.com/gdecamposgomes/candidatura-senai) | Uma aplicação web criada sob demanda da coordenação do SENAI Rio Claro para substituir planilhas manuais, aplicado em produção no processo seletivo de 2026. O portal conecta candidatos, empresas e administradores, contando com validação de CPF/CNPJ, geração de relatórios e criptografia de dados conforme a LGPD. | `Python` `Flask` `HTML` `CSS` `JavaScript` |
+| [**CIESP Conecta**](https://github.com/gdecamposgomes/ciesp-conecta) | TCC em equipe no SENAI sob demanda real do CIESP. Modernizamos o projeto, convertendo o CIESP Conecta, um simples PDF com informações de empresas associadas, em uma plataforma web dinâmica para facilitar o networking B2B entre empresas associadas. | `Python` `Flask` `HTML` `CSS` `JavaScript` `PWA` |
 
 ---
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=gdecamposgomes&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=0e75b6&style=flat" alt="Profile views"/>
 </p>
-
----
-
-## 📫 Contato | Contact
-
-- 💼 LinkedIn: [guilherme-de-campos-gomes](https://www.linkedin.com/in/guilherme-de-campos-gomes-58b433433)
-- 📧 E-mail: [gdecamposgomes.br@gmail.com](mailto:gdecamposgomes.br@gmail.com)
 
 ---
 
