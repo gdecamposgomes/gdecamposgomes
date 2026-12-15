@@ -79,9 +79,9 @@
 
 | Projeto | Descrição | Tecnologias |
 |---------|-----------|-------------|
-| [**Nome do Projeto 1**](https://github.com/SEU_USUARIO/projeto-1) | Descrição curta do que o projeto faz. | `Python` `Flask` `MySQL` |
-| [**Nome do Projeto 2**](https://github.com/SEU_USUARIO/projeto-2) | Descrição curta do que o projeto faz. | `C#` `.NET MAUI` `SQLite` |
-| [**Nome do Projeto 3**](https://github.com/SEU_USUARIO/projeto-3) | Descrição curta do que o projeto faz. | `HTML` `CSS` `JavaScript` |
+| [**Nome do Projeto 1**](https://github.com/gdecamposgomes/sonic-battle) | Descrição curta do que o projeto faz. | `Python` |
+| [**Nome do Projeto 2**](https://github.com/gdecamposgomes/candidatura-senai) | Descrição curta do que o projeto faz. | `C#` `.NET MAUI` `SQLite` |
+| [**Nome do Projeto 3**](https://github.com/gdecamposgomes/ciesp-conecta) | Descrição curta do que o projeto faz. | `HTML` `CSS` `JavaScript` |
 
 ---
 
@@ -93,11 +93,11 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SEU_USUARIO&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=gdecamposgomes&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=0e75b6&style=flat" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=gdecamposgomes&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=0e75b6&style=flat" alt="Profile views"/>
 </p>
 
 ---
