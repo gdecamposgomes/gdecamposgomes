@@ -106,16 +106,6 @@
 
 - 💼 LinkedIn: [guilherme-de-campos-gomes](https://www.linkedin.com/in/guilherme-de-campos-gomes-58b433433)
 - 📧 E-mail: [gdecamposgomes.br@gmail.com](mailto:gdecamposgomes.br@gmail.com)
-- 🌐 Portfólio: este próprio perfil do GitHub | This GitHub profile
-
----
-
-## 💡 Curiosidades | Fun facts
-
-- 🎮 Tenho vontade de voltar a mexer com desenvolvimento de jogos.
-- 🐍 Flask é meu framework favorito para web.
-- 🗣️ Falo português e inglês (fluente).
-- ⚡ Fun fact: o primeiro "Hello, World!" nunca é o último.
 
 ---
 
