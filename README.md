@@ -13,6 +13,8 @@
   </a>
 </p>
 
+---
+
 ## 👋 Sobre mim | About me
 
 **🇧🇷** Olá! Sou o Guilherme de Campos Gomes, recém-formado como **Técnico em Desenvolvimento de Sistemas** pelo SESI SENAI. Sou apaixonado por programação, gosto muito de desenvolvimento web com Flask e atuo como full stack. Também tenho vontade de voltar a trabalhar com **desenvolvimento de jogos**. Estou em busca de oportunidades para crescer e contribuir com bons projetos.
