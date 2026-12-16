@@ -79,6 +79,12 @@ I’ll be using this space to document my professional growth, share code, and b
 
 ---
 
+## Linguagens mais usadas | Top languages
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gdecamposgomes&layout=compact&hide_border=true&bg_color=0d1117&text_color=ffffff)](https://github.com/anuraghazra/github-readme-stats)
+
+---
+
 ## 🚀 Projetos em destaque | Featured projects
 
 | Projeto | Descrição | Tecnologias |
