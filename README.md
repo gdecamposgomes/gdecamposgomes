@@ -22,7 +22,7 @@ Foi estudando lógica de programação que encontrei o que realmente gosto de fa
 Uso este espaço para registrar minha evolução, compartilhar código e construir soluções reais.
 
 **🇺🇸** Hello! I’m Guilherme de Campos Gomes, a recent graduate of the **Systems Development Technician** program at SENAI, completed as part of an integrated curriculum with my high school education at SESI.
-It was while studying programming logic that I discovered what I truly enjoy doing. Currently, my primary focus is on **Python** and **Flask**, a framework I’ve already used to develop a real-world project that was deployed to production. I also have a keen interest in **gamedev**, a field I’ve explored a bit in the past and plan to return to someday.
+It was while studying programming logic that I discovered what I truly enjoy doing. Currently, my primary focus is on **Python** and **Flask**, a framework I’ve already used to develop a real-world project that was deployed to production. I also have a slight interest in **gamedev**, a field I’ve explored a bit in the past and plan to return to someday.
 I’ll be using this space to document my professional growth, share code, and build real-world solutions.
 
 ---
